@@ -18,7 +18,7 @@ async function submitData() {
     try {
 
         const response = await fetch(
-            "https://bajaj-project-max0.onrender.com/bfhl", {
+           "https://bajaj-backend-gg97.onrender.com/bfhl", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
